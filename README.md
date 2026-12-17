@@ -11,7 +11,7 @@ A full-stack web application that performs automated exploratory data analysis (
 **Modern Decoupled Architecture:** RESTful Flask API backend paired with a responsive React + Tailwind CSS frontend.
 
 
-## 🏗️ System Architecture & Data Flow
+##  System Architecture & Data Flow
 
 <img width="1344" height="756" alt="image_e8bbef51" src="https://github.com/user-attachments/assets/e6c9504d-bef8-448b-90ad-2d73f8852430" />
 
